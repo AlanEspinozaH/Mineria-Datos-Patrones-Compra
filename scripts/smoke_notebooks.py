@@ -22,5 +22,5 @@ for path in sorted((root / "notebooks").glob("*.ipynb")):
     else:
         cells = [c.source for c in notebook.cells if c.cell_type == "code"]
         subprocess.run([sys.executable, "-"], input="\n\n".join(cells),
-                       text=True, cwd=root, check=True)
+                       text=True, cwd=root, check=True, encoding="utf-8")
     print("OK", path.name, flush=True)
