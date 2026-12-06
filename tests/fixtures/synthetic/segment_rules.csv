@@ -1,0 +1,2 @@
+Cluster,antecedents,consequents,support,confidence,lift,support_count,antecedent_count,consequent_count,n_baskets
+1,"[""A""]","[""B""]",0.5,1,2,1,1,1,2

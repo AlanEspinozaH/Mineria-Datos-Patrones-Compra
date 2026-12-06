@@ -1,0 +1,7 @@
+Cluster,antecedents,consequents,scope,n_baskets,antecedent_count,consequent_count,support_count,support,confidence,lift,passes,delta_conf_vs_rest
+1,"[""A""]","[""B""]",segment,2,1,1,1,0.5,1,2,false,0.5
+1,"[""A""]","[""B""]",rest,2,2,1,1,0.5,0.5,1,false,
+1,"[""A""]","[""B""]",global,4,3,2,2,0.5,0.6666666666666666,1.3333333333333333,false,
+0,"[""A""]","[""B""]",segment,2,2,1,1,0.5,0.5,1,false,-0.5
+0,"[""A""]","[""B""]",rest,2,1,1,1,0.5,1,2,false,
+0,"[""A""]","[""B""]",global,4,3,2,2,0.5,0.6666666666666666,1.3333333333333333,false,

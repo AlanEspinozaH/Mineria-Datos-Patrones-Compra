@@ -1,0 +1,4 @@
+CustomerID,Recency,Frequency,Monetary,AverageTicket,ProductDiversity,BasketSize,RepeatRate
+00101,1,2,7,3.5,2,1.5,0.5
+00102,2,1,5,5,2,2,0
+00103,1,1,4,4,1,1,0

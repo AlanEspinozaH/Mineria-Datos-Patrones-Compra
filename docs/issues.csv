@@ -1,0 +1,12 @@
+ID,Title,Responsable,Fase,Dependencias,Aceptacion
+INF-01,Publicar base y abrir las cuatro ramas,I4,Infraestructura,,Los cuatro clonan main y reproducen las pruebas sintéticas
+DAT-01,Auditar fuente y población,I1,Datos,INF-01,Hash XLSX verificado y conteos de exclusión reconciliados
+DAT-02,Exportar compras y RFM clásico y extendido,I1,Datos,DAT-01,CSV v1 y una fila por cliente; documentar variable propia y limitaciones
+CLU-01,Preparar representación y baseline K-means,I2,Modelos,INF-01,Smoke sintético y grilla con transformaciones y semillas fijadas
+CLU-02,Comparar K-means GMM DBSCAN e interpretar,I2,Modelos,DAT-02 + CLU-01,Etiquetas completas y métricas en espacio común con cobertura y estabilidad
+PAT-01,Definir cestas por factura y API compartida,I3,Patrones,INF-01,Conteos manuales de fixtures coinciden; cesta de un artículo conservada
+PAT-02,Minar reglas globales y medir rendimiento,I3,Patrones,DAT-02 + PAT-01,Apriori y FP-Growth dan los mismos itemsets y conteos; tres tiempos por punto
+SEG-01,Preparar comparador y control de población,I4,Integración,INF-01,Fixture reconciliada para global segmento y resto; política de ruido acordada
+SEG-02,Comparar reglas locales y validar robustez,I4,Integración,CLU-02 + PAT-02 + SEG-01,Unión de candidatas recontada y sensibilidad documentada incluso si no hay hallazgos
+PAP-01,Entregar métodos y referencias de las cuatro áreas,I1-I4,Paper,INF-01,Cada responsable revisa su sección y aporta una referencia pertinente
+FIN-01,Reproducir integrar paper y ensayar,I4,Entrega,SEG-02 + PAP-01,Cuaderno 05 y tablas reales trazables; paper compilado y revisión de los cuatro
